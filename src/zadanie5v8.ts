@@ -45,3 +45,5 @@ bunny.showInfo();
 
 bunny.setAge(-1);
 bunny.showInfo();
+
+export { createRabbit };
